@@ -1,0 +1,212 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+img, iframe, video {
+    max-width: 100%;
+}
+
+.container, .container-fluid {
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+}
+
+body {
+    padding-top: 110px;
+    background-color: #fff;
+}
+a{
+    text-decoration: none;
+}
+
+.btn:hover{
+    background-color: #003078;
+    transform: translateY(-5px);
+}
+
+.btn{
+    display: inline-block;
+    transition: transform 0.1s ease-in-out;
+}
+
+/* Navbar links */
+.navbar .nav-link {
+    font-weight: 500;
+    padding: 8px 15px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: #0d6efd;
+}
+
+/* Dropdown animation */
+.dropdown-menu {
+    border-radius: 8px;
+}
+
+/* Top bar icons hover */
+.top-nav a:hover {
+    color: #0d6efd !important;
+}
+
+/* Mobile spacing fix */
+@media (max-width: 991px) {
+    body {
+        padding-top: 80px;
+    }
+}
+
+
+
+/* about section  */
+.about .content {
+    list-style: none;
+}
+
+
+/* News-Events */
+.News-Events .carousel-inner .carousel-item img {
+    border-radius: 20px;
+}
+
+
+/* Meet-our-team */
+.Meet-our-team .card {
+    height: 400px;
+}
+
+.Meet-our-team .card .card-body i {
+    border: 1px solid white;
+    border-radius: 50px;
+    transform: translateY(0px);
+    background-color: rgb(0, 103, 205);
+    color: white;
+}
+
+.Meet-our-team .card .card-body .card-title {
+    margin-top: -40px;
+}
+
+
+.Meet-our-team .card .social-icons {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.4s ease-in-out;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+.Meet-our-team .card:hover .social-icons {
+    opacity: 1;
+    transform: translateY(-60px);
+}
+
+.Meet-our-team .card:hover .social-icons i {
+    color: white;
+}
+
+
+/* COMPLAINT-FORM */
+.COMPLAINT-FORM input {
+    padding: 10px;
+}
+
+
+/* footer */
+.footer .container .row li {
+    list-style: none;
+}
+
+.footer .container .row li a {
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.1s ease-in-out;
+}
+
+.footer .container .row li input {
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.footer .social-icons i {
+    border: 1px solid white;
+    border-radius: 50px;
+    transform: translateY(0px);
+    background-color: rgb(0, 103, 205);
+    color: white;
+}
+
+.footer li:hover a{
+    transform: translateX(10px);
+}
+
+
+/* Contact Us */
+.contact-section .top{
+    background-color: #E8EAED;
+    border-radius: 10px;
+    padding: 50px 10px 10px 10px;
+}
+
+.contact-section .map-container {
+    width: 100%;
+    height: 300px;
+}
+
+.contact-section .map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.social-icons i {
+    cursor: pointer;
+    display: inline-block;
+    transition: transform 0.3s ease-in-out;
+}
+.social-icons i:hover{
+    transform: translateY(-5px);
+}
+
+.contact-section .social-icons i{
+    border-radius: 50%;
+    background-color: rgb(0, 103, 205);
+    color: white;
+    box-shadow: 0px 1px 5px rgb(164, 164, 164);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none;
+    border-radius: 50%;
+    padding: 10px 14px;
+    z-index: 9999;
+}
+
+.back-to-top:hover {
+    background-color: #0b5ed7;
+}
+
+.box {
+    height: 300px;
+    width: 100%;
+    background: linear-gradient(to top, #2193b0, #6dd5ed);
+
+}
+
+.box h1{
+    color: white;
+    font-size: 50px;
+
+}
+
